@@ -1,0 +1,5 @@
+{
+  "name": "Life Simulator",
+  "description": "A web-based life simulation game where you progress through life stages with random events and attributes.",
+  "requestFramePermissions": []
+}
